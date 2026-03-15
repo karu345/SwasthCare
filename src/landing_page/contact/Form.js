@@ -15,10 +15,9 @@ function Form() {
       <Navbar />
       <div className="container py-5">
         <div className="row align-items-center">
-        
           <div className="col-md-6 text-center mb-4 mb-md-0">
             <img
-              src="media/images/con.png"
+              src="media/images/Contact.png"
               alt="Contact Doctor"
               style={{ width: "75%" }}
               className="hero-float"
@@ -36,35 +35,48 @@ function Form() {
             <form onSubmit={handleSubmit}>
               <div className="mb-3">
                 <label className="form-label">Name</label>
-                <input
-                  type="text"
-                  className="form-control"
-                  placeholder="Enter your name"
-                  required
-                />
+                <div className="input-group">
+                  <span className="input-group-text">👤</span>
+                  <input
+                    type="text"
+                    className="form-control"
+                    placeholder="Enter your name"
+                    required
+                  />
+                </div>
               </div>
 
               <div className="mb-3">
                 <label className="form-label">Email</label>
-                <input
-                  type="email"
-                  className="form-control"
-                  placeholder="Enter your email"
-                  required
-                />
+                <div className="input-group">
+                  <span className="input-group-text">📧</span>
+                  <input
+                    type="email"
+                    className="form-control"
+                    placeholder="Enter your email"
+                    required
+                  />
+                </div>
               </div>
 
               <div className="mb-3">
                 <label className="form-label">Message</label>
-                <textarea
-                  className="form-control"
-                  rows="4"
-                  placeholder="Write your message..."
-                  required
-                ></textarea>
+                <div className="input-group">
+                  <span className="input-group-text">💬</span>
+                  <textarea
+                    className="form-control"
+                    rows="4"
+                    placeholder="Write your message..."
+                    required
+                  ></textarea>
+                </div>
               </div>
 
-              <button className="btn btn-primary sc-btn" style={{backgroundColor: "#4dc0c0", borderColor: "#4dc0c0"}} type="submit">
+              <button
+                className="btn btn-primary sc-btn"
+                style={{ backgroundColor: "#4dc0c0", borderColor: "#4dc0c0" }}
+                type="submit"
+              >
                 Send Message
               </button>
             </form>

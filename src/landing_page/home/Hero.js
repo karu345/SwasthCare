@@ -10,7 +10,7 @@ function Hero() {
                     <Link className="btn btn-primary btn-lg px-5 sc-btn" to={'/login'} style={{backgroundColor: "#4dc0c0", borderColor: "#4dc0c0"}}>Get Started <i class="fa fa-arrow-right"></i></Link>
                 </div>
                 <div className="col">
-                    <img src='media/images/hero.png' alt="Hero" className="img-fluid hero-float" style={{maxWidth: '95%'}} />
+                    <img src='media/images/hero.png' alt="Hero" className="img-fluid hero-float" style={{maxWidth: '87%'}} />
                 </div>
             </div>
         </div>

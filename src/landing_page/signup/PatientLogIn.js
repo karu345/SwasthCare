@@ -3,7 +3,7 @@ import Navbar from "../Navbar";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 
-function LogIn() {
+function PatientLogIn() {
   const [submitted, setSubmitted] = useState(false);
 
   const handleSubmit = (e) => {
@@ -19,7 +19,7 @@ function LogIn() {
           
           <div className="col-md-6 text-center mb-4 mb-md-0">
             <img
-              src="/media/images/log.png"
+              src="/media/images/Patient.png"
               alt="Illustration"
               className="hero-float"
               style={{maxWidth: '95%'}}
@@ -35,12 +35,28 @@ function LogIn() {
             <form onSubmit={handleSubmit}>
               <div className="mb-3">
                 <label className="form-label">Email</label>
-                <input type="email" className="form-control" required />
+                <div className="input-group">
+                  <span className="input-group-text">📧</span>
+                  <input
+                    type="email"
+                    className="form-control"
+                    placeholder="Enter your email"
+                    required
+                  />
+                </div>
               </div>
 
               <div className="mb-3">
                 <label className="form-label">Password</label>
-                <input type="password" className="form-control" required />
+                <div className="input-group">
+                  <span className="input-group-text">🔒</span>
+                  <input
+                    type="password"
+                    className="form-control"
+                    placeholder="Enter your password"
+                    required
+                  />
+                </div>
               </div>
 
               <button className="btn btn-primary w-100 sc-btn" style={{backgroundColor: "#4dc0c0", borderColor: "#4dc0c0"}} type="submit">
@@ -50,7 +66,7 @@ function LogIn() {
 
             <p className="mt-3">
               Don't have an account?
-              <Link to="/signup" className="ms-1 text-primary fw-semibold">
+              <Link to="/patient-signup" className="ms-1 text-primary fw-semibold">
                 Signup
               </Link>
             </p>
@@ -68,4 +84,4 @@ function LogIn() {
   );
 }
 
-export default LogIn;
+export default PatientLogIn;

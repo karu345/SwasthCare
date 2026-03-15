@@ -64,7 +64,7 @@ function Navbar() {
               </span>
               <ul className="dropdown-menu">
                 <li>
-                  <Link className="dropdown-item" to="/login">
+                  <Link className="dropdown-item" to="/patient-login">
                     Patient Login
                   </Link>
                 </li>

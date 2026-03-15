@@ -67,3 +67,24 @@ code {
 .sc-btn:active {
   transform: scale(0.95);
 }
+
+.input-group-text {
+  background-color: #e6f4f4;
+  border-right: none;
+}
+
+.form-control {
+  border-left: none;
+}
+
+.form-control:focus {
+  border-color: #4fb6b6;
+  box-shadow: 0 0 0 0.15rem rgba(79, 182, 182, 0.25);
+}
+
+.form-container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
