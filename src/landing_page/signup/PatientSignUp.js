@@ -1,15 +1,18 @@
 import Footer from "../Footer";
 import Navbar from "../Navbar";
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 function PatientSignUp() {
   const [submitted, setSubmitted] = useState(false);
+  const navigate = useNavigate();
 
   const handleSubmit = (e) => {
     e.preventDefault();
     setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 2000);
+    setTimeout(() => {
+      navigate("/patient-login")
+    }, 1500);
   };
   return (
     <div>
@@ -92,7 +95,7 @@ function PatientSignUp() {
 
             {submitted && (
               <div className="alert alert-success text-center mt-3 p-2">
-                &#x2714; Account Created (Demo)
+                &#x2714; Account created successfully! Redirecting to login...
               </div>
             )}
           </div>
